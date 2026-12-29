@@ -1,0 +1,14 @@
+import { createRoot } from 'react-dom/client';
+import '@fontsource/playfair-display/700.css';
+import '@fontsource/playfair-display/700-italic.css';
+import '@fontsource/cinzel/600.css';
+import '@fontsource/montserrat/400.css';
+import '@fontsource/montserrat/600.css';
+import './styles/global.css';
+import './styles/icons.css';
+import './styles/home.css';
+import './styles/library.css';
+import './styles/readings.css';
+import './styles/dashboard.css';
+import { App } from './ui/App';
+createRoot(document.getElementById('aplicacao')!).render(<App />);

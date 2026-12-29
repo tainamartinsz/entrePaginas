@@ -1,0 +1,51 @@
+.indicadoresLeitura {
+  display: flex;
+  gap: 16px;
+}
+
+.indicadoresLeitura p {
+  margin: 0;
+  width: 96px;
+  padding: 10px 6px 24px;
+  text-align: center;
+  background: var(--soft);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+  border-top: 6px solid var(--green);
+}
+
+.indicadoresLeitura b {
+  display: block;
+  font-size: 30px;
+}
+
+.paineisEstatisticas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.cartaoEstatisticas {
+  background: var(--soft);
+  padding: 16px;
+  min-height: 220px;
+}
+
+.graficoLeituras {
+  display: flex;
+  align-items: end;
+  gap: 4px;
+  min-height: 180px;
+  overflow-x: auto;
+}
+
+.graficoLeituras div {
+  flex: 1;
+  text-align: center;
+  font-size: 11px;
+}
+
+.graficoLeituras i {
+  display: block;
+  background: var(--green);
+}

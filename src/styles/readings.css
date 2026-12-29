@@ -1,0 +1,45 @@
+.listaLivrosLeitura {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.listaLivrosLeitura article {
+  display: flex;
+  gap: 14px;
+  padding-bottom: 14px;
+  border-bottom: 18px solid var(--light);
+}
+
+.listaLivrosLeitura .capaLivro {
+  width: 100px;
+  height: 150px;
+}
+
+.acoesLivro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 8px;
+}
+
+.acoesLivro button {
+  border: 0;
+  padding: 5px 0;
+  background: none;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+}
+
+.acoesLivro span button {
+  border: 1px solid var(--dark);
+  padding: 2px 8px;
+}
+
+.acoesLivro label {
+  margin-top: 0.3rem;
+  display: flex;
+  gap: 7px;
+}
+

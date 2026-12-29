@@ -1,0 +1,209 @@
+/*=======================================*/
+/* BANNER DA HOME */
+/*=======================================*/
+
+.bannerInicio {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  min-height: clamp(12rem, 25vw, 20rem);
+  margin: clamp(0.75rem, 2vw, 1.5625rem) clamp(0.75rem, 2vw, 1.5rem) 0;
+  padding: clamp(1.5rem, 5vw, 4rem);
+  border-radius: 6px;
+  background-color: var(--dark);
+  background-image: url('../../public/livrosBanner.svg');
+  background-size: 76rem;
+  background-position: center;
+  background-repeat: no-repeat, no-repeat;
+  color: var(--soft);
+}
+
+.tituloBannerInicio {
+  margin: 0;
+  color: var(--soft);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 4.5vw, 4rem);
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.tituloBannerInicio em {
+  color: var(--soft);
+  font-style: italic;
+}
+
+.citacaoBannerInicio {
+  width: min(45%, 27rem);
+  min-width: 0;
+  margin: 0;
+  color: var(--soft);
+  text-align: right;
+}
+
+.citacaoBannerInicio p {
+  margin: 0;
+  color: var(--soft);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.1rem, 2.2vw, 1.8rem);
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.citacaoBannerInicio p em {
+  color: var(--green);
+  font-style: italic;
+}
+
+.citacaoBannerInicio cite {
+  display: block;
+  margin-top: 0.875rem;
+  color: var(--soft);
+  font-family: Montserrat, sans-serif;
+  font-size: clamp(0.75rem, 1.2vw, 0.95rem);
+  font-style: normal;
+  opacity: 0.75;
+}
+
+/*=======================================*/
+/* SEÇÃO LIVROS RECENTES */
+/*=======================================*/
+
+.secaoInicioLivrosRecentes h2 {
+  font-family: Montserrat, sans-serif;
+}
+
+/*=======================================*/
+/* INFORMAÇÕES PROGRESSO DE LEITURA */
+/*=======================================*/
+
+.infoProgresso {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.infoProgresso h2,
+.infoProgresso small {
+  margin: 0;
+}
+
+/*=======================================*/
+/* BLOCO META DE LEITURA */
+/*=======================================*/
+
+.secaoMetaLeitura {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 36px;
+  width: 100%;
+}
+
+.conteudoProgresso {
+  min-width: 0;
+}
+
+.conteudoProgresso h2 {
+  margin: 0 0 8px;
+}
+
+.barraProgresso {
+  width: 100%;
+  height: 1.8rem;
+}
+
+#frmMetaLeitura {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  width: fit-content;
+  margin: 0;
+  margin-top: 0.8rem;
+}
+
+#frmMetaLeitura h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+#metaInpBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#metaInpBtn .inpMetaLeitura {
+  width: 110px;
+  height: 37px;
+  box-sizing: border-box;
+}
+
+#metaInpBtn .btnSalvarMetaLeitura {
+  height: 37px;
+  margin: 0;
+}
+
+
+
+@media (max-width: 900px) {
+  .bannerInicio {
+    gap: 1.25rem;
+    padding: clamp(1.5rem, 5vw, 3.5rem);
+  }
+
+  .citacaoBannerInicio {
+    width: 45%;
+  }
+}
+
+@media (max-width: 700px) {
+  .bannerInicio {
+    margin: 0.75rem;
+    gap: 1rem;
+    padding: clamp(1.25rem, 5vw, 2rem);
+    background-image: none;
+  }
+
+  .tituloBannerInicio {
+    font-size: clamp(1.5rem, 6vw, 2.25rem);
+    white-space: normal;
+  }
+
+  .citacaoBannerInicio {
+    width: 48%;
+  }
+
+  .citacaoBannerInicio p {
+    font-size: clamp(0.875rem, 3vw, 1.125rem);
+  }
+
+  .citacaoBannerInicio cite {
+    font-size: 0.6875rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .bannerInicio {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+  }
+
+  .citacaoBannerInicio {
+    width: 100%;
+    text-align: left;
+  }
+
+  .citacaoBannerInicio p {
+    text-align: left;
+  }
+
+  .citacaoBannerInicio cite {
+    text-align: right;
+  }
+}
